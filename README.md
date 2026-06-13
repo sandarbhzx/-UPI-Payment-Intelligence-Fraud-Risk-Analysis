@@ -2,8 +2,6 @@
 Developed an end-to-end analytics solution on 7 UPI datasets containing 10,000+ transactions using SQL, Python, Statistics, and Power BI, identifying fraud risk drivers, reducing operational inefficiencies, and generating business recommendations capable of lowering fraud exposure by 15–25% and transaction failures below 3%.
 
 
-# UPI Payment Intelligence & Fraud Risk Analysis
-
 ## Project Overview
 
 This project analyzes UPI transaction data to uncover fraud patterns, customer behavior, merchant risks, transaction failures, and operational performance. Using Excel, SQL, Python, Statistics, and Power BI, an end-to-end analytics pipeline was developed to transform raw transactional data into actionable business insights.
